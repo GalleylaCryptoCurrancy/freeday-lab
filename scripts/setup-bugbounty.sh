@@ -12,11 +12,19 @@ echo "== system deps =="
 sudo apt-get update -qq
 sudo apt-get install -y -qq curl git wget unzip jq tmux htop nmap 2>&1 | tail -2
 
-echo "== python tools (venv) =="
+echo "== python tools (separate venvs - garak and PyRIT conflict in one venv) =="
+# garak and PyRIT 1.2.1 have conflicting dependencies if installed together
+# (pip ResolutionImpossible, seen in Codespace 4 Dec 2026). In the VM they
+# were verified working in separate venvs, so do the same here.
+python3 -m venv ~/.venvs/garak
+~/.venvs/garak/bin/pip install -q --upgrade pip
+~/.venvs/garak/bin/pip install -q "garak==0.17.1"
+python3 -m venv ~/.venvs/pyrit
+~/.venvs/pyrit/bin/pip install -q --upgrade pip
+~/.venvs/pyrit/bin/pip install -q "pyrit==1.2.1"
 python3 -m venv ~/.venvs/bugbounty
 ~/.venvs/bugbounty/bin/pip install -q --upgrade pip
-# garak 0.17.1 + PyRIT 1.2.1 + semgrep (versions verified 2 Dec 2026)
-~/.venvs/bugbounty/bin/pip install -q "garak==0.17.1" "pyrit==1.2.1" "semgrep" "requests" "cryptography"
+~/.venvs/bugbounty/bin/pip install -q "semgrep" "requests" "cryptography"
 # PentestGPT 1.0.0 (commands: pentestgpt-legacy, pentestgpt-agent)
 ~/.venvs/bugbounty/bin/pip install -q "pentestgpt==1.0.0"
 
@@ -37,8 +45,9 @@ echo "== ollama (local LLM, optional, small models only) =="
 curl -fsSL https://ollama.com/install.sh | sh 2>&1 | tail -2 || echo "ollama install failed - install manually"
 
 echo "== done =="
-~/.venvs/bugbounty/bin/python -c "import garak, pyrit; print('garak+pyrit ok')"
-~/.venvs/bugbounty/bin/garak --version || true
+~/.venvs/garak/bin/python -c "import garak; print('garak ok')"
+~/.venvs/pyrit/bin/python -c "import pyrit; print('pyrit ok')"
+~/.venvs/garak/bin/garak --version || true
 promptfoo --version || true
 nuclei -version || true
 echo "Add your LLM key: export OPENAI_API_KEY=... (never commit it)"
