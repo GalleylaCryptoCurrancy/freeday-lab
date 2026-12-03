@@ -25,8 +25,14 @@ python3 -m venv ~/.venvs/pyrit
 python3 -m venv ~/.venvs/bugbounty
 ~/.venvs/bugbounty/bin/pip install -q --upgrade pip
 ~/.venvs/bugbounty/bin/pip install -q "semgrep" "requests" "cryptography"
-# PentestGPT 1.0.0 (commands: pentestgpt-legacy, pentestgpt-agent)
-~/.venvs/bugbounty/bin/pip install -q "pentestgpt==1.0.0"
+# PentestGPT 1.0.0 is NOT on PyPI (PyPI only has 0.8.0, seen in Codespace
+# 4 Dec 2026). Install editable from the repo, same as in the VM
+# (verified 2 Dec 2026, commands: pentestgpt-legacy, pentestgpt-agent).
+if [ ! -d ~/repos/PentestGPT ]; then
+  mkdir -p ~/repos
+  git clone -q https://github.com/GreyDGL/PentestGPT.git ~/repos/PentestGPT
+fi
+~/.venvs/bugbounty/bin/pip install -q -e ~/repos/PentestGPT
 
 echo "== node tools =="
 npm install -g promptfoo@0.126.0 2>&1 | tail -2
