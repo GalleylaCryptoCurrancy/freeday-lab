@@ -1,0 +1,75 @@
+{
+  "as_of": "2026-12-19T01:00:00Z",
+  "new_and_eligible": [
+    {
+      "deadline": "2026-12-24T21:52:00Z",
+      "flags": [],
+      "key": "bring your ugliest recurring workflow",
+      "reward": {
+        "amount": "0.0074",
+        "currency": "ETH"
+      },
+      "sources": [
+        "poidh:2001",
+        "aggregator:agg-88"
+      ],
+      "status": "open",
+      "title": "Bring Your Ugliest Recurring Workflow!"
+    },
+    {
+      "deadline": "2026-12-28T00:00:00Z",
+      "flags": [],
+      "key": "audit the public landing-page links",
+      "reward": {
+        "amount": "25.00",
+        "currency": "USD"
+      },
+      "sources": [
+        "task_board:tb-17"
+      ],
+      "status": "open",
+      "title": "Audit the public landing-page links"
+    },
+    {
+      "deadline": "2027-01-05T12:00:00Z",
+      "flags": [],
+      "key": "translate the setup guide to spanish",
+      "reward": {
+        "amount": "0.01",
+        "currency": "ETH"
+      },
+      "sources": [
+        "aggregator:agg-91"
+      ],
+      "status": "open",
+      "title": "Translate the setup guide to Spanish"
+    },
+    {
+      "deadline": null,
+      "flags": [
+        "no_deadline"
+      ],
+      "key": "record a 60-second demo video",
+      "reward": {
+        "amount": "40.00",
+        "currency": "USD"
+      },
+      "sources": [
+        "task_board:tb-18"
+      ],
+      "status": "open",
+      "title": "Record a 60-second demo video"
+    }
+  ],
+  "summary": {
+    "dropped": {
+      "already_claimed": 1,
+      "already_seen": 1,
+      "cancelled": 1,
+      "duplicate": 1,
+      "expired": 1
+    },
+    "input_records": 9,
+    "kept": 4
+  }
+}
