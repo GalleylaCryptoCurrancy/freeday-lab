@@ -1,0 +1,472 @@
+{
+  "canonical_sha256": "68e06104e429d5d7ab078e35cb0ff07c652bd516d0a9ec6af619127311f124e3",
+  "causal_stage": {
+    "causal_estimate": {
+      "adjust": [
+        "C"
+      ],
+      "estimate": -3.022436676709784,
+      "ipw": -3.022436676709784,
+      "method": "backdoor",
+      "scope": "sample distribution under declared DAG and assumptions only",
+      "status": "IDENTIFIED_UNDER_ASSUMPTIONS"
+    },
+    "n_rows": 4000,
+    "naive_unadjusted_diff": 0.5616989291391103,
+    "true_effect": -3.0
+  },
+  "environment": {
+    "fleet_edges": 52,
+    "fleet_nodes": 32,
+    "load_range_clusterA": [
+      0.185264,
+      0.297931
+    ],
+    "load_range_clusterB": [
+      0.340448,
+      0.43421
+    ],
+    "platform": "Linux-7.0.0-57-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "seed": 1618
+  },
+  "integration_probes": {
+    "abstain_downstream_key_access": {
+      "raises": "KeyError: 'estimate'"
+    },
+    "bool_treatment_causal": {
+      "raises": "ValueError: binary treatment and finite outcome required"
+    },
+    "causal_abstain_returns": {
+      "reason": "unsupported assumptions",
+      "status": "ABSTAIN"
+    },
+    "causal_float_adjust_value": {
+      "raises": "ValueError: Adjustment values must be bounded categorical strings or integers"
+    },
+    "connectivity_1000_nodes": {
+      "ok": [
+        1000
+      ]
+    },
+    "connectivity_input_mutated": false,
+    "directed_path_connectivity": {
+      "component_sizes": [
+        8
+      ],
+      "largest_component_fraction_original": 1.0,
+      "scope": "undirected static connectivity, not service availability"
+    },
+    "directed_path_push_sum": {
+      "estimates": [
+        0.0,
+        0.004975124378109453,
+        0.010049251281030794,
+        0.015225335414071681,
+        0.020506449022864835,
+        0.02589578773508696,
+        0.03139667675029131,
+        3.5000000000000004
+      ],
+      "initial_mean": 3.5,
+      "mass_error": 3.552713678800501e-15,
+      "max_error": 3.5,
+      "weight_error": 1.7763568394002505e-15
+    },
+    "duplicate_edges_connectivity": {
+      "component_sizes": [
+        3
+      ],
+      "largest_component_fraction_original": 1.0,
+      "scope": "undirected static connectivity, not service availability"
+    },
+    "duplicate_edges_push_sum": {
+      "estimates": [
+        0.0,
+        0.058823529411764705,
+        3.000000000000045
+      ],
+      "initial_mean": 3.0,
+      "mass_error": 0.0,
+      "max_error": 3.0,
+      "weight_error": 0.0
+    },
+    "extra_keys_ignored": {
+      "connectivity": {
+        "ok": {
+          "component_sizes": [
+            2
+          ],
+          "largest_component_fraction_original": 1.0,
+          "scope": "undirected static connectivity, not service availability"
+        }
+      },
+      "push_sum": {
+        "ok": {
+          "estimates": [
+            1.0
+          ],
+          "initial_mean": 1.0,
+          "mass_error": 0.0,
+          "max_error": 0.0,
+          "weight_error": 0.0
+        }
+      },
+      "queue": {
+        "ok": {
+          "mean_system_time": 1.0,
+          "mean_wait_queue": 0.5,
+          "model": "stationary M/M/1",
+          "stable": true,
+          "utilization": 0.5
+        }
+      }
+    },
+    "float_node_id_connectivity": {
+      "raises": "ValueError: Integer endpoints required"
+    },
+    "json_roundtrip_then_connectivity": {
+      "ok": {
+        "component_sizes": [
+          3
+        ],
+        "largest_component_fraction_original": 1.0,
+        "scope": "undirected static connectivity, not service availability"
+      }
+    },
+    "naive_removed_passthrough": {
+      "raises": "ValueError: Invalid directed edge"
+    },
+    "none_into_regret": {
+      "raises": "ValueError: Expected a finite numeric vector with magnitude at most 1e9"
+    },
+    "output_keys": {
+      "causal_abstain": [
+        "reason",
+        "status"
+      ],
+      "connectivity": [
+        "component_sizes",
+        "largest_component_fraction_original",
+        "scope"
+      ],
+      "push_sum": [
+        "estimates",
+        "initial_mean",
+        "mass_error",
+        "max_error",
+        "weight_error"
+      ],
+      "queue_unstable": [
+        "mean_system_time",
+        "mean_wait_queue",
+        "model",
+        "stable",
+        "utilization"
+      ],
+      "ramsey": [
+        "colourings_examined",
+        "formal_kernel_verified",
+        "red_edges",
+        "status"
+      ],
+      "regret": [
+        "column_policy",
+        "duality_gap",
+        "iterations",
+        "lower_value",
+        "row_policy",
+        "upper_value"
+      ]
+    },
+    "outputs_json_serialisable": {
+      "causal_abstain": {
+        "ok": 58
+      },
+      "connectivity": {
+        "ok": 143
+      },
+      "push_sum": {
+        "ok": 118
+      },
+      "queue_unstable": {
+        "ok": 117
+      },
+      "ramsey": {
+        "ok": 144
+      },
+      "regret": {
+        "ok": 134
+      }
+    },
+    "push_sum_1000_nodes": {
+      "raises": "ValueError: Expected a finite numeric vector with magnitude at most 1e9"
+    },
+    "push_sum_steps_sweep_intact": {
+      "10": 0.0758058539909841,
+      "100": 0.015902057611145937,
+      "25": 0.05719116683420439,
+      "300": 0.0005159786304226865,
+      "50": 0.03732573929688354
+    },
+    "queue_unstable_returns": {
+      "mean_system_time": null,
+      "mean_wait_queue": null,
+      "model": "stationary M/M/1",
+      "stable": false,
+      "utilization": 1.0
+    },
+    "ramsey_exhausted_returns": {
+      "colourings_examined": 16384,
+      "formal_kernel_verified": false,
+      "red_edges": [],
+      "status": "EXHAUSTED"
+    },
+    "ramsey_fleet_size_32": {
+      "raises": "ValueError: Only 3 through 6 vertices supported"
+    },
+    "regret_17_rows": {
+      "raises": "ValueError: Invalid game or iteration count"
+    },
+    "silent_index_shift": {
+      "estimates": [
+        10.0,
+        20.0,
+        30.0,
+        34.99999999999999
+      ],
+      "initial_mean": 25.0,
+      "mass_error": 1.4210854715202004e-14,
+      "max_error": 15.0,
+      "weight_error": 0.0
+    },
+    "tuple_edges_connectivity": {
+      "raises": "ValueError: Integer endpoints required"
+    },
+    "tuple_edges_push_sum": {
+      "raises": "ValueError: Invalid directed edge"
+    },
+    "typo_removed_key": {
+      "component_sizes": [
+        3
+      ],
+      "largest_component_fraction_original": 1.0,
+      "scope": "undirected static connectivity, not service availability"
+    }
+  },
+  "policy_stage": {
+    "penalty_-50.0": {
+      "payoff_matrix": [
+        [
+          -0.8844323717460287,
+          -50.0,
+          -50.0
+        ],
+        [
+          -0.8596951537274551,
+          -1.032656833992082,
+          -1.895450055542418
+        ],
+        [
+          -0.7356435109572185,
+          -1.128449097575488,
+          -50.35
+        ]
+      ],
+      "policy_names": [
+        "do_nothing",
+        "add_capacity_+25%mu",
+        "shed_load_-15%lam"
+      ],
+      "regret": {
+        "column_policy": [
+          3.333333333333333e-05,
+          3.333333333333333e-05,
+          0.9999333333333332
+        ],
+        "duality_gap": 0.003290034065148939,
+        "iterations": 10000,
+        "lower_value": -1.8986768046701215,
+        "row_policy": [
+          3.333333333333333e-05,
+          0.9999331659091234,
+          3.3500757543213707e-05
+        ],
+        "upper_value": -1.8953867706049725
+      },
+      "unstable_cells": [
+        "do_nothing@1.1",
+        "do_nothing@1.25",
+        "shed_load_-15%lam@1.25"
+      ],
+      "worst_case_value_regret_policy": -1.8986768046701215,
+      "worst_case_value_uniform_baseline": -34.081816685180804
+    },
+    "penalty_-500.0": {
+      "payoff_matrix": [
+        [
+          -0.8844323717460287,
+          -500.0,
+          -500.0
+        ],
+        [
+          -0.8596951537274551,
+          -1.032656833992082,
+          -1.895450055542418
+        ],
+        [
+          -0.7356435109572185,
+          -1.128449097575488,
+          -500.35
+        ]
+      ],
+      "policy_names": [
+        "do_nothing",
+        "add_capacity_+25%mu",
+        "shed_load_-15%lam"
+      ],
+      "regret": {
+        "column_policy": [
+          3.333333333333333e-05,
+          3.333333333333333e-05,
+          0.9999333333333332
+        ],
+        "duality_gap": 0.03329005438015109,
+        "iterations": 10000,
+        "lower_value": -1.9286768249851236,
+        "row_policy": [
+          3.333333333333333e-05,
+          0.9999333170173428,
+          3.334964932391356e-05
+        ],
+        "upper_value": -1.8953867706049725
+      },
+      "unstable_cells": [
+        "do_nothing@1.1",
+        "do_nothing@1.25",
+        "shed_load_-15%lam@1.25"
+      ],
+      "worst_case_value_regret_policy": -1.9286768249851236,
+      "worst_case_value_uniform_baseline": -334.0818166851808
+    }
+  },
+  "reproducibility": {
+    "identical": true,
+    "rerun_PYTHONHASHSEED_0": "68e06104e429d5d7ab078e35cb0ff07c652bd516d0a9ec6af619127311f124e3",
+    "rerun_PYTHONHASHSEED_42": "68e06104e429d5d7ab078e35cb0ff07c652bd516d0a9ec6af619127311f124e3",
+    "this_run": "68e06104e429d5d7ab078e35cb0ff07c652bd516d0a9ec6af619127311f124e3"
+  },
+  "scenario_bridge_endpoint_removed": {
+    "connectivity": {
+      "component_sizes": [
+        16,
+        15
+      ],
+      "largest_component_fraction_original": 0.5,
+      "scope": "undirected static connectivity, not service availability"
+    },
+    "estimate_spread": 0.15709563333333362,
+    "gate_decision": "ABSTAIN: fragmented, consensus is per-component",
+    "lambda_error_pct": -25.175115778937737,
+    "lambda_naive_from_node0": 7.470654866666665,
+    "lambda_true": 9.984185,
+    "mu_total": 10.540000000000001,
+    "push_sum_estimate_node0": 0.2409888666666666,
+    "push_sum_max_error": 0.08108161720430115,
+    "queue_naive": {
+      "mean_system_time": 0.32580239645907505,
+      "mean_wait_queue": 0.2309257361175191,
+      "model": "stationary M/M/1",
+      "stable": true,
+      "utilization": 0.7087907843137253
+    },
+    "queue_true": {
+      "mean_system_time": 1.7991597923769573,
+      "mean_wait_queue": 1.7042831320354013,
+      "model": "stationary M/M/1",
+      "stable": true,
+      "utilization": 0.947266129032258
+    },
+    "removed": [
+      15
+    ],
+    "scenario": "bridge endpoint 15 removed",
+    "survivors": 31,
+    "true_mean_survivor_load": 0.32207048387096776,
+    "wall_seconds": 0.0135
+  },
+  "scenario_intact": {
+    "connectivity": {
+      "component_sizes": [
+        32
+      ],
+      "largest_component_fraction_original": 1.0,
+      "scope": "undirected static connectivity, not service availability"
+    },
+    "estimate_spread": 0.0010084403436757539,
+    "gate_decision": "TRUST consensus",
+    "lambda_error_pct": -0.1125141458069208,
+    "lambda_naive_from_node0": 10.250907287543072,
+    "lambda_true": 10.262454,
+    "mu_total": 10.88,
+    "push_sum_estimate_node0": 0.320340852735721,
+    "push_sum_max_error": 0.0005159786304226865,
+    "queue_naive": {
+      "mean_system_time": 1.5895908189660761,
+      "mean_wait_queue": 1.4976790542601937,
+      "model": "stationary M/M/1",
+      "stable": true,
+      "utilization": 0.9421789786344734
+    },
+    "queue_true": {
+      "mean_system_time": 1.6193125694280244,
+      "mean_wait_queue": 1.527400804722142,
+      "model": "stationary M/M/1",
+      "stable": true,
+      "utilization": 0.9432402573529411
+    },
+    "removed": [],
+    "scenario": "intact",
+    "survivors": 32,
+    "true_mean_survivor_load": 0.3207016875,
+    "wall_seconds": 0.011
+  },
+  "scenario_ordinary_node_removed": {
+    "connectivity": {
+      "component_sizes": [
+        31
+      ],
+      "largest_component_fraction_original": 0.96875,
+      "scope": "undirected static connectivity, not service availability"
+    },
+    "estimate_spread": 0.0006721198403621953,
+    "gate_decision": "TRUST consensus",
+    "lambda_error_pct": -0.08124188373988857,
+    "lambda_naive_from_node0": 10.038383996778805,
+    "lambda_true": 10.046546,
+    "mu_total": 10.540000000000001,
+    "push_sum_estimate_node0": 0.3238188386057679,
+    "push_sum_max_error": 0.0003532042335310792,
+    "queue_naive": {
+      "mean_system_time": 1.9935568115418223,
+      "mean_wait_queue": 1.8986801512002662,
+      "model": "stationary M/M/1",
+      "stable": true,
+      "utilization": 0.9524083488404937
+    },
+    "queue_true": {
+      "mean_system_time": 2.026531348413422,
+      "mean_wait_queue": 1.9316546880718661,
+      "model": "stationary M/M/1",
+      "stable": true,
+      "utilization": 0.9531827324478177
+    },
+    "removed": [
+      7
+    ],
+    "scenario": "ordinary node 7 removed",
+    "survivors": 31,
+    "true_mean_survivor_load": 0.324082129032258,
+    "wall_seconds": 0.0199
+  }
+}
