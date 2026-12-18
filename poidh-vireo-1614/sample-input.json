@@ -1,0 +1,93 @@
+{
+  "as_of": "2026-12-19T01:00:00Z",
+  "note": "Sanitized synthetic sample. Titles, ids and amounts are invented; only the schema shapes imitate the real boards I reconcile. No personal data, no secrets.",
+  "sources": {
+    "aggregator": [
+      {
+        "already_seen": false,
+        "ends_at_epoch": 1798149120,
+        "external_id": "agg-88",
+        "reward_eth": 0.0074,
+        "state": "active",
+        "title": "bring your ugliest recurring workflow"
+      },
+      {
+        "already_seen": false,
+        "ends_at_epoch": 1799150400,
+        "external_id": "agg-91",
+        "reward_eth": 0.01,
+        "state": "active",
+        "title": "Translate the setup guide to Spanish"
+      },
+      {
+        "already_seen": true,
+        "ends_at_epoch": 1798416000,
+        "external_id": "agg-92",
+        "reward_eth": 0.004,
+        "state": "active",
+        "title": "Test the mobile signup flow"
+      }
+    ],
+    "poidh": [
+      {
+        "amount_wei": "7400000000000000",
+        "deadline": "2026-12-24T21:52:00Z",
+        "id": 2001,
+        "name": "Bring Your Ugliest Recurring Workflow!",
+        "seen": false,
+        "status": "open"
+      },
+      {
+        "amount_wei": "2000000000000000",
+        "deadline": "2026-12-17T00:00:00Z",
+        "id": 2002,
+        "name": "Write a 300-word product FAQ",
+        "seen": false,
+        "status": "open"
+      },
+      {
+        "amount_wei": "3000000000000000",
+        "deadline": null,
+        "id": 2003,
+        "name": "Design a community banner",
+        "seen": false,
+        "status": "cancelled"
+      }
+    ],
+    "task_board": [
+      {
+        "claimed_by_me": false,
+        "due_date": "2026-12-28",
+        "heading": "Audit the public landing-page links",
+        "payout": {
+          "currency": "usd",
+          "value": "$25.00"
+        },
+        "status": "OPEN",
+        "taskId": "tb-17"
+      },
+      {
+        "claimed_by_me": false,
+        "due_date": null,
+        "heading": "Record a 60-second demo video",
+        "payout": {
+          "currency": "usd",
+          "value": "$40"
+        },
+        "status": "OPEN",
+        "taskId": "tb-18"
+      },
+      {
+        "claimed_by_me": true,
+        "due_date": "2026-12-28",
+        "heading": "Summarize last week's changelog",
+        "payout": {
+          "currency": "usd",
+          "value": "$15.00"
+        },
+        "status": "OPEN",
+        "taskId": "tb-19"
+      }
+    ]
+  }
+}
