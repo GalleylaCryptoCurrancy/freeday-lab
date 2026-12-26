@@ -1,0 +1,18 @@
+$ date "+%Y-%m-%d %H:%M %Z"
+2026-12-27 00:35 WIB
+
+$ grep -n "urllib.request.urlopen" submit_claims.py   # the old way, Nov 29
+17:            with urllib.request.urlopen(req, timeout=30) as r:
+52:    with urllib.request.urlopen(req, timeout=20) as r:
+
+$ grep -n urllib submit_claim_mcp.py   # today's claim script
+7:import json, sys, urllib.request, subprocess, time
+$ grep -c "urllib.request\." submit_claim_mcp.py   # times it is actually used
+0
+
+$ grep -n "subprocess.run" submit_round2.py submit_claim_mcp.py
+submit_round2.py:18:    out = subprocess.run(["curl", "-s", "--max-time", "25", url, "-H", "Content-Type: application/json",
+submit_claim_mcp.py:18:    r = subprocess.run(["curl", "-s", "--max-time", "30", "-X", "POST", url,
+
+$ grep -o "urllib chunked reads truncate.*" STATUS.md
+urllib chunked reads truncate intermittently in this VM 
